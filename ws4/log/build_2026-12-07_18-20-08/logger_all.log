@@ -1,0 +1,300 @@
+[0.124s] DEBUG:colcon:Command line arguments: ['/bin/colcon', 'build', '--symlink-install']
+[0.124s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=128, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7fef03fa3790>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7fef03fa3310>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7fef03fa3310>>)
+[0.352s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.353s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.353s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.353s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.353s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.353s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.353s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/msee22_description) by extensions ['ignore', 'ignore_ament_install']
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/msee22_description) by extension 'ignore'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/msee22_description) by extension 'ignore_ament_install'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/msee22_description) by extensions ['colcon_pkg']
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/msee22_description) by extension 'colcon_pkg'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/msee22_description) by extensions ['colcon_meta']
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/msee22_description) by extension 'colcon_meta'
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(src/msee22_description) by extensions ['ros']
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(src/msee22_description) by extension 'ros'
+[0.379s] DEBUG:colcon.colcon_core.package_identification:Package 'src/msee22_description' with type 'ros.ament_python' and name 'msee22_description'
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_joint_pub) by extensions ['ignore', 'ignore_ament_install']
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_joint_pub) by extension 'ignore'
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_joint_pub) by extension 'ignore_ament_install'
+[0.380s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_joint_pub) by extensions ['colcon_pkg']
+[0.380s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_joint_pub) by extension 'colcon_pkg'
+[0.380s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_joint_pub) by extensions ['colcon_meta']
+[0.380s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_joint_pub) by extension 'colcon_meta'
+[0.380s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_joint_pub) by extensions ['ros']
+[0.380s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_joint_pub) by extension 'ros'
+[0.381s] DEBUG:colcon.colcon_core.package_identification:Package 'src/py_joint_pub' with type 'ros.ament_python' and name 'py_joint_pub'
+[0.381s] Level 1:colcon.colcon_core.package_identification:_identify(src/table_description) by extensions ['ignore', 'ignore_ament_install']
+[0.381s] Level 1:colcon.colcon_core.package_identification:_identify(src/table_description) by extension 'ignore'
+[0.381s] Level 1:colcon.colcon_core.package_identification:_identify(src/table_description) by extension 'ignore_ament_install'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(src/table_description) by extensions ['colcon_pkg']
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(src/table_description) by extension 'colcon_pkg'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(src/table_description) by extensions ['colcon_meta']
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(src/table_description) by extension 'colcon_meta'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(src/table_description) by extensions ['ros']
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(src/table_description) by extension 'ros'
+[0.383s] DEBUG:colcon.colcon_core.package_identification:Package 'src/table_description' with type 'ros.ament_python' and name 'table_description'
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(src/wall_description) by extensions ['ignore', 'ignore_ament_install']
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(src/wall_description) by extension 'ignore'
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(src/wall_description) by extension 'ignore_ament_install'
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src/wall_description) by extensions ['colcon_pkg']
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src/wall_description) by extension 'colcon_pkg'
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src/wall_description) by extensions ['colcon_meta']
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src/wall_description) by extension 'colcon_meta'
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src/wall_description) by extensions ['ros']
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src/wall_description) by extension 'ros'
+[0.385s] DEBUG:colcon.colcon_core.package_identification:Package 'src/wall_description' with type 'ros.ament_python' and name 'wall_description'
+[0.385s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.385s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.385s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.385s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.385s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.404s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.404s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.407s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 364 installed packages in /opt/ros/humble
+[0.409s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'cmake_args' from command line to 'None'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'cmake_target' from command line to 'None'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.453s] DEBUG:colcon.colcon_core.verb:Building package 'msee22_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description', 'merge_install': False, 'path': '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/src/msee22_description', 'symlink_install': True, 'test_result_base': None}
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'cmake_args' from command line to 'None'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'cmake_target' from command line to 'None'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'cmake_clean_cache' from command line to 'False'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'cmake_clean_first' from command line to 'False'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'cmake_force_configure' from command line to 'False'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'ament_cmake_args' from command line to 'None'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'catkin_cmake_args' from command line to 'None'
+[0.453s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.454s] DEBUG:colcon.colcon_core.verb:Building package 'py_joint_pub' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/py_joint_pub', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub', 'merge_install': False, 'path': '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/src/py_joint_pub', 'symlink_install': True, 'test_result_base': None}
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'cmake_args' from command line to 'None'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'cmake_target' from command line to 'None'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.454s] DEBUG:colcon.colcon_core.verb:Building package 'table_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description', 'merge_install': False, 'path': '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/src/table_description', 'symlink_install': True, 'test_result_base': None}
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'cmake_args' from command line to 'None'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'cmake_target' from command line to 'None'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.454s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.454s] DEBUG:colcon.colcon_core.verb:Building package 'wall_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/wall_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description', 'merge_install': False, 'path': '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/src/wall_description', 'symlink_install': True, 'test_result_base': None}
+[0.455s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.456s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.456s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/src/msee22_description' with build type 'ament_python'
+[0.456s] Level 1:colcon.colcon_core.shell:create_environment_hook('msee22_description', 'ament_prefix_path')
+[0.458s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.458s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/hook/ament_prefix_path.ps1'
+[0.460s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/hook/ament_prefix_path.dsv'
+[0.461s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/hook/ament_prefix_path.sh'
+[0.462s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.462s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.467s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/src/py_joint_pub' with build type 'ament_python'
+[0.467s] Level 1:colcon.colcon_core.shell:create_environment_hook('py_joint_pub', 'ament_prefix_path')
+[0.467s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/py_joint_pub/hook/ament_prefix_path.ps1'
+[0.469s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/py_joint_pub/hook/ament_prefix_path.dsv'
+[0.470s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/py_joint_pub/hook/ament_prefix_path.sh'
+[0.471s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.471s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.475s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/src/table_description' with build type 'ament_python'
+[0.475s] Level 1:colcon.colcon_core.shell:create_environment_hook('table_description', 'ament_prefix_path')
+[0.476s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/hook/ament_prefix_path.ps1'
+[0.478s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/hook/ament_prefix_path.dsv'
+[0.479s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/hook/ament_prefix_path.sh'
+[0.480s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.480s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.484s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/src/wall_description' with build type 'ament_python'
+[0.484s] Level 1:colcon.colcon_core.shell:create_environment_hook('wall_description', 'ament_prefix_path')
+[0.484s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/share/wall_description/hook/ament_prefix_path.ps1'
+[0.486s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/share/wall_description/hook/ament_prefix_path.dsv'
+[0.487s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/share/wall_description/hook/ament_prefix_path.sh'
+[0.488s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.488s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.784s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/src/msee22_description'
+[0.785s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.785s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.092s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/src/py_joint_pub'
+[1.092s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.092s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.396s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/src/table_description'
+[1.396s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.396s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.700s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/src/wall_description'
+[1.700s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.700s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.173s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: alias, update_catalog, build_ext, check, test, upload_docs, install_data, extract_messages, build_scripts, rotate, install, build_sphinx, develop, bdist_wheel, build_clib, saveopts, isort, egg_info, build_py, sdist, symlink_data, clean, setopt, install_scripts, install_headers, bdist_rpm, install_egg_info, easy_install, compile_catalog, build, register, upload, bdist_dumb, init_catalog, install_lib, bdist, dist_info, bdist_egg
+[2.175s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: alias, update_catalog, build_ext, check, test, upload_docs, install_data, extract_messages, build_scripts, rotate, install, build_sphinx, develop, bdist_wheel, build_clib, saveopts, isort, egg_info, build_py, sdist, symlink_data, clean, setopt, install_scripts, install_headers, bdist_rpm, install_egg_info, easy_install, compile_catalog, build, register, upload, bdist_dumb, init_catalog, install_lib, bdist, dist_info, bdist_egg
+[2.176s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: alias, update_catalog, build_ext, check, test, upload_docs, install_data, extract_messages, build_scripts, rotate, install, build_sphinx, develop, bdist_wheel, build_clib, saveopts, isort, egg_info, build_py, sdist, symlink_data, clean, setopt, install_scripts, install_headers, bdist_rpm, install_egg_info, easy_install, compile_catalog, build, register, upload, bdist_dumb, init_catalog, install_lib, bdist, dist_info, bdist_egg
+[2.181s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: alias, update_catalog, build_ext, check, test, upload_docs, install_data, extract_messages, build_scripts, rotate, install, build_sphinx, develop, bdist_wheel, build_clib, saveopts, isort, egg_info, build_py, sdist, symlink_data, clean, setopt, install_scripts, install_headers, bdist_rpm, install_egg_info, easy_install, compile_catalog, build, register, upload, bdist_dumb, init_catalog, install_lib, bdist, dist_info, bdist_egg
+[2.493s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --uninstall, --prefix, --script-dir, --local-snapshots-ok, --multi-version, --quiet, --install-layout, --zip-ok, --no-find-links, --egg-path, --site-dirs, --find-links, --allow-hosts, --index-url, --upgrade, --install-dir, --optimize, --force-installation-into-system-dir, --build-directory, --dry-run, --always-unzip, --version, --no-deps, --record, --help, --exclude-scripts, --editable, --no-user-cfg, --verbose, --user, --always-copy
+[2.503s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --uninstall, --prefix, --script-dir, --local-snapshots-ok, --multi-version, --quiet, --install-layout, --zip-ok, --no-find-links, --egg-path, --site-dirs, --find-links, --allow-hosts, --index-url, --upgrade, --install-dir, --optimize, --force-installation-into-system-dir, --build-directory, --dry-run, --always-unzip, --version, --no-deps, --record, --help, --exclude-scripts, --editable, --no-user-cfg, --verbose, --user, --always-copy
+[2.504s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description': PYTHONPATH=/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description/build --no-deps symlink_data
+[2.509s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --uninstall, --prefix, --script-dir, --local-snapshots-ok, --multi-version, --quiet, --install-layout, --zip-ok, --no-find-links, --egg-path, --site-dirs, --find-links, --allow-hosts, --index-url, --upgrade, --install-dir, --optimize, --force-installation-into-system-dir, --build-directory, --dry-run, --always-unzip, --version, --no-deps, --record, --help, --exclude-scripts, --editable, --no-user-cfg, --verbose, --user, --always-copy
+[2.511s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/py_joint_pub': PYTHONPATH=/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/py_joint_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/py_joint_pub/build --no-deps symlink_data
+[2.517s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --uninstall, --prefix, --script-dir, --local-snapshots-ok, --multi-version, --quiet, --install-layout, --zip-ok, --no-find-links, --egg-path, --site-dirs, --find-links, --allow-hosts, --index-url, --upgrade, --install-dir, --optimize, --force-installation-into-system-dir, --build-directory, --dry-run, --always-unzip, --version, --no-deps, --record, --help, --exclude-scripts, --editable, --no-user-cfg, --verbose, --user, --always-copy
+[2.519s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description': PYTHONPATH=/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/build --no-deps symlink_data
+[2.527s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/wall_description': PYTHONPATH=/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/wall_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/wall_description/build --no-deps symlink_data
+[3.073s] Level 1:colcon.colcon_core.shell:create_environment_hook('msee22_description', 'pythonpath_develop')
+[3.074s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description/share/msee22_description/hook/pythonpath_develop.ps1'
+[3.074s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description' returned '0': PYTHONPATH=/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description/build --no-deps symlink_data
+[3.076s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description/share/msee22_description/hook/pythonpath_develop.dsv'
+[3.077s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description/share/msee22_description/hook/pythonpath_develop.sh'
+[3.082s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description' for CMake module files
+[3.084s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description' for CMake config files
+[3.089s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/lib'
+[3.089s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/bin'
+[3.089s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/lib/pkgconfig/msee22_description.pc'
+[3.089s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/lib/python3.10/site-packages'
+[3.089s] Level 1:colcon.colcon_core.shell:create_environment_hook('msee22_description', 'pythonpath')
+[3.090s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/hook/pythonpath.ps1'
+[3.090s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/hook/pythonpath.dsv'
+[3.091s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/hook/pythonpath.sh'
+[3.092s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/bin'
+[3.093s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(msee22_description)
+[3.093s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/package.ps1'
+[3.094s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/package.dsv'
+[3.095s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/package.sh'
+[3.097s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/package.bash'
+[3.098s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/share/msee22_description/package.zsh'
+[3.099s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/share/colcon-core/packages/msee22_description)
+[3.101s] Level 1:colcon.colcon_core.shell:create_environment_hook('table_description', 'pythonpath_develop')
+[3.101s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/share/table_description/hook/pythonpath_develop.ps1'
+[3.103s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description' returned '0': PYTHONPATH=/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/build --no-deps symlink_data
+[3.104s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/share/table_description/hook/pythonpath_develop.dsv'
+[3.104s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/share/table_description/hook/pythonpath_develop.sh'
+[3.105s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description' for CMake module files
+[3.107s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description' for CMake config files
+[3.112s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/lib'
+[3.112s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/bin'
+[3.112s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/lib/pkgconfig/table_description.pc'
+[3.112s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/lib/python3.10/site-packages'
+[3.112s] Level 1:colcon.colcon_core.shell:create_environment_hook('table_description', 'pythonpath')
+[3.113s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/hook/pythonpath.ps1'
+[3.114s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/hook/pythonpath.dsv'
+[3.114s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/hook/pythonpath.sh'
+[3.116s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/bin'
+[3.116s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(table_description)
+[3.116s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/package.ps1'
+[3.117s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/package.dsv'
+[3.118s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/package.sh'
+[3.119s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/package.bash'
+[3.120s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/package.zsh'
+[3.121s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/colcon-core/packages/table_description)
+[3.122s] Level 1:colcon.colcon_core.shell:create_environment_hook('py_joint_pub', 'pythonpath_develop')
+[3.122s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/py_joint_pub/share/py_joint_pub/hook/pythonpath_develop.ps1'
+[3.124s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/py_joint_pub/share/py_joint_pub/hook/pythonpath_develop.dsv'
+[3.124s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/py_joint_pub' returned '0': PYTHONPATH=/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/py_joint_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/py_joint_pub/build --no-deps symlink_data
+[3.125s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/py_joint_pub/share/py_joint_pub/hook/pythonpath_develop.sh'
+[3.126s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub' for CMake module files
+[3.128s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub' for CMake config files
+[3.132s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/lib'
+[3.132s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/bin'
+[3.132s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/lib/pkgconfig/py_joint_pub.pc'
+[3.132s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/lib/python3.10/site-packages'
+[3.133s] Level 1:colcon.colcon_core.shell:create_environment_hook('py_joint_pub', 'pythonpath')
+[3.133s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/py_joint_pub/hook/pythonpath.ps1'
+[3.134s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/py_joint_pub/hook/pythonpath.dsv'
+[3.134s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/py_joint_pub/hook/pythonpath.sh'
+[3.136s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/bin'
+[3.136s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(py_joint_pub)
+[3.136s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/py_joint_pub/package.ps1'
+[3.137s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/py_joint_pub/package.dsv'
+[3.138s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/py_joint_pub/package.sh'
+[3.139s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/py_joint_pub/package.bash'
+[3.140s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/py_joint_pub/package.zsh'
+[3.141s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/colcon-core/packages/py_joint_pub)
+[3.143s] Level 1:colcon.colcon_core.shell:create_environment_hook('wall_description', 'pythonpath_develop')
+[3.143s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/wall_description/share/wall_description/hook/pythonpath_develop.ps1'
+[3.145s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/wall_description' returned '0': PYTHONPATH=/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/wall_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/wall_description/build --no-deps symlink_data
+[3.145s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/wall_description/share/wall_description/hook/pythonpath_develop.dsv'
+[3.146s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/wall_description/share/wall_description/hook/pythonpath_develop.sh'
+[3.147s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description' for CMake module files
+[3.149s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description' for CMake config files
+[3.153s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/lib'
+[3.153s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/bin'
+[3.154s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/lib/pkgconfig/wall_description.pc'
+[3.154s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/lib/python3.10/site-packages'
+[3.154s] Level 1:colcon.colcon_core.shell:create_environment_hook('wall_description', 'pythonpath')
+[3.154s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/share/wall_description/hook/pythonpath.ps1'
+[3.155s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/share/wall_description/hook/pythonpath.dsv'
+[3.156s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/share/wall_description/hook/pythonpath.sh'
+[3.157s] Level 1:colcon.colcon_core.environment:checking '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/bin'
+[3.157s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wall_description)
+[3.157s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/share/wall_description/package.ps1'
+[3.158s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/share/wall_description/package.dsv'
+[3.159s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/share/wall_description/package.sh'
+[3.160s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/share/wall_description/package.bash'
+[3.161s] INFO:colcon.colcon_core.shell:Creating package script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/share/wall_description/package.zsh'
+[3.162s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/wall_description/share/colcon-core/packages/wall_description)
+[3.163s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[3.163s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[3.163s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[3.163s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[3.171s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[3.171s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[3.171s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[3.179s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[3.180s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/local_setup.ps1'
+[3.181s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/_local_setup_util_ps1.py'
+[3.183s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/setup.ps1'
+[3.184s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/local_setup.sh'
+[3.186s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/_local_setup_util_sh.py'
+[3.187s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/setup.sh'
+[3.188s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/local_setup.bash'
+[3.189s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/setup.bash'
+[3.190s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/local_setup.zsh'
+[3.191s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/setup.zsh'

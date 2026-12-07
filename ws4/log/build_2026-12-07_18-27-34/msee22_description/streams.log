@@ -1,0 +1,16 @@
+[2.217s] Invoking command in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description': PYTHONPATH=/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description/build --no-deps symlink_data
+[2.539s] running develop
+[2.788s] running egg_info
+[2.788s] writing msee22_description.egg-info/PKG-INFO
+[2.789s] writing dependency_links to msee22_description.egg-info/dependency_links.txt
+[2.790s] writing entry points to msee22_description.egg-info/entry_points.txt
+[2.790s] writing requirements to msee22_description.egg-info/requires.txt
+[2.791s] writing top-level names to msee22_description.egg-info/top_level.txt
+[2.794s] reading manifest file 'msee22_description.egg-info/SOURCES.txt'
+[2.796s] writing manifest file 'msee22_description.egg-info/SOURCES.txt'
+[2.797s] running build_ext
+[2.797s] Creating /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/lib/python3.10/site-packages/msee22-description.egg-link (link to .)
+[2.800s] 
+[2.800s] Installed /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description
+[2.800s] running symlink_data
+[2.841s] Invoked command in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description' returned '0': PYTHONPATH=/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/msee22_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/msee22_description/build --no-deps symlink_data

@@ -1,0 +1,16 @@
+[2.186s] Invoking command in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description': PYTHONPATH=/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/build --no-deps symlink_data
+[2.522s] running develop
+[2.786s] running egg_info
+[2.786s] writing table_description.egg-info/PKG-INFO
+[2.787s] writing dependency_links to table_description.egg-info/dependency_links.txt
+[2.787s] writing entry points to table_description.egg-info/entry_points.txt
+[2.788s] writing requirements to table_description.egg-info/requires.txt
+[2.788s] writing top-level names to table_description.egg-info/top_level.txt
+[2.793s] reading manifest file 'table_description.egg-info/SOURCES.txt'
+[2.794s] writing manifest file 'table_description.egg-info/SOURCES.txt'
+[2.796s] running build_ext
+[2.796s] Creating /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/lib/python3.10/site-packages/table-description.egg-link (link to .)
+[2.798s] 
+[2.798s] Installed /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description
+[2.798s] running symlink_data
+[2.836s] Invoked command in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description' returned '0': PYTHONPATH=/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/build --no-deps symlink_data

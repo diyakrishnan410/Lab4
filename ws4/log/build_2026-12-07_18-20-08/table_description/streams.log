@@ -1,0 +1,32 @@
+[2.043s] Invoking command in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description': PYTHONPATH=/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/build --no-deps symlink_data
+[2.345s] running develop
+[2.574s] running egg_info
+[2.574s] creating table_description.egg-info
+[2.574s] writing table_description.egg-info/PKG-INFO
+[2.576s] writing dependency_links to table_description.egg-info/dependency_links.txt
+[2.577s] writing entry points to table_description.egg-info/entry_points.txt
+[2.577s] writing requirements to table_description.egg-info/requires.txt
+[2.578s] writing top-level names to table_description.egg-info/top_level.txt
+[2.580s] writing manifest file 'table_description.egg-info/SOURCES.txt'
+[2.584s] reading manifest file 'table_description.egg-info/SOURCES.txt'
+[2.585s] writing manifest file 'table_description.egg-info/SOURCES.txt'
+[2.587s] running build_ext
+[2.587s] Creating /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/lib/python3.10/site-packages/table-description.egg-link (link to .)
+[2.589s] 
+[2.589s] Installed /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description
+[2.589s] running symlink_data
+[2.589s] creating /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/ament_index
+[2.589s] creating /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/ament_index/resource_index
+[2.590s] creating /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/ament_index/resource_index/packages
+[2.590s] symbolically linking /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/resource/table_description -> /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/ament_index/resource_index/packages
+[2.591s] symbolically linking /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/package.xml -> /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description
+[2.591s] creating /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/launch
+[2.592s] symbolically linking /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/launch/view_table.launch.py -> /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/launch
+[2.592s] creating /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/rviz
+[2.593s] symbolically linking /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/rviz/table.rviz -> /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/rviz
+[2.593s] creating /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/urdf
+[2.593s] symbolically linking /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/urdf/inertials.xacro -> /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/urdf
+[2.594s] symbolically linking /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/urdf/materials.xacro -> /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/urdf
+[2.594s] symbolically linking /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/urdf/table.urdf.xacro -> /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/urdf
+[2.595s] symbolically linking /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/urdf/table_macro.xacro -> /home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/urdf
+[2.627s] Invoked command in '/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description' returned '0': PYTHONPATH=/home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/min/a/krish463/ece569-fall2026/Lab4/ws4/install/table_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/min/a/krish463/ece569-fall2026/Lab4/ws4/build/table_description/build --no-deps symlink_data
