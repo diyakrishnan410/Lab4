@@ -692,11 +692,11 @@ def main():
 
     # calculate Tsd for each time step
     Tsd = np.zeros((4, 4, len(t)))
-    R0, p0 = ECE569_TransToRp(T0)
+    #R0, p0 = ECE569_TransToRp(T0)
     for i in range(len(t)):
         # Tsd[:, :, i] = ...
-        pd = p0 + np.array([x[i], y[i], 0])
-        Tsd[:, :, i] = ECE569_RpToTrans(R0, pd)
+        T_traj = ECE569_RpToTrans(np.eye(3), np.array([x[i], y[i], 0]))
+        Tsd[:, :, i] = T0 @ T_traj
         
     # plot p(t) vs t in the {s} frame
     """xs = Tsd[0, 3, :]
@@ -706,7 +706,7 @@ def main():
     ax.plot(xs, ys, zs, 'b-',label='p(t)')
     ax.plot(xs[0], ys[0], zs[0], 'go',label='start')
     ax.plot(xs[-1], ys[-1], zs[-1], 'rx',label='end')
-    ax.set_aspect('equal')
+    ax.set_aspect('auto')
     ax.set_title('Trajectory in s frame')
     ax.set_xlabel('x (m)')
     ax.set_ylabel('y (m)')
@@ -757,7 +757,7 @@ def main():
     plt.legend(bbox_to_anchor=(1.05, 1.0), loc='upper left')
     plt.grid()
     plt.tight_layout()
-    plt.show()"""
+    plt.show() """
 
     # verify that the joint angles will trace out our trajectory
     actual_Tsd = np.zeros((4, 4, len(t)))
@@ -770,7 +770,7 @@ def main():
     xs = actual_Tsd[0, 3, :]
     ys = actual_Tsd[1, 3, :]
     zs = actual_Tsd[2, 3, :]
-    ax = plt.figure().add_subplot(projection='3d')
+    """ax = plt.figure().add_subplot(projection='3d')
     ax.plot(xs, ys, zs, 'b-',label='p(t)')
     ax.plot(xs[0], ys[0], zs[0], 'go',label='start')
     ax.plot(xs[-1], ys[-1], zs[-1], 'rx',label='end')
@@ -780,8 +780,8 @@ def main():
     ax.set_zlabel('z (m)')
     ax.set_title('Verified Trajectory in s frame')
     ax.legend()
-    plt.show()
-  
+    plt.show()"""
+
     # Verify the robot does not enter kinematic singularity
     # by plotting the mu3 manipulability measure
     mu3s = np.zeros(len(t))
@@ -794,23 +794,23 @@ def main():
     for i in range(len(t)):
         Jb = ECE569_JacobianBody(B, thetaAll[:, i])          # get the body jacobain for thetaAll[:, i]
         Jv = Jb[3:6, :]                               # get the last three rows of Jb
-        mu3s[i] = np.sqrt(np.linalg.det(np.dot(Jv, Jv.T)))  # compute mu3 = sqrt(det(Jv Jv^T)) using numpy
+        mu3s[i] = np.sqrt(max(0.0, np.linalg.det(np.dot(Jv, Jv.T))))  # compute mu3 = sqrt(det(Jv Jv^T)) using numpy
 
-    """
+    
     plt.plot(t, mu3s, '-')
     plt.xlabel('t (seconds)')
     plt.ylabel(r'$\mu_3 = \sqrt{det(J_v J_v^\top)}$')
     plt.title('Manipulability')
     plt.grid()
     plt.tight_layout()
-    plt.show()"""
+    plt.show()
 
     # save to csv file (you can modify the led column to control the led)
     # led = 1 means the led is on, led = 0 means the led is off
     led = np.ones_like(t)
     data = np.column_stack((t, thetaAll.T, led))
     # TODO: replace the csv filename with your own
-    # np.savetxt('my_purdue_id.csv', data, delimiter=',')
+    np.savetxt('krish463.csv', data, delimiter=',')
     # np.savetxt('my_purdue_id_bonus.csv', data, delimiter=',') # only need to submit the bonus trajectory to Brightspace
     
 
