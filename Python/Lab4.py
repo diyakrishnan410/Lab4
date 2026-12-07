@@ -222,6 +222,7 @@ def ECE569_TransInv(T):
     R, p = ECE569_TransToRp(T)
     Rt = np.array(R).T
     # TODO: return (inverse of T using formula from class)
+    return np.r_[np.c_[Rt, -np.dot(Rt, p)], [[0, 0, 0, 1]]] 
 
 def ECE569_VecTose3(V):
     """Converts a spatial velocity vector into a 4x4 matrix in se3
@@ -238,6 +239,12 @@ def ECE569_VecTose3(V):
                   [ 0,  0,  0, 0]])
     """
     # TODO: return (the 4x4 se3 representation of V using formula from class)
+    omg = V[0:3]
+    v = V[3:6]
+
+    omgmat = ECE569_VecToso3(omg)
+
+    return np.r_[np.c_[omgmat, v], [[0, 0, 0, 0]]]
 
 def ECE569_se3ToVec(se3mat):
     """ Converts an se3 matrix into a spatial velocity vector
@@ -254,6 +261,9 @@ def ECE569_se3ToVec(se3mat):
         np.array([1, 2, 3, 4, 5, 6])
     """
     # TODO: return (the 6-vector corresponding to se3mat using formula from class)
+    omg = ECE569_so3ToVec(se3mat[0: 3, 0: 3])
+    v = se3mat[0: 3, 3]
+    return np.r_[omg, v] 
 
 def ECE569_Adjoint(T):
     """Computes the ECE569_adjoint representation of a homogeneous transformation
@@ -277,6 +287,9 @@ def ECE569_Adjoint(T):
     """
     R, p = ECE569_TransToRp(T)
     # TODO: return (the 6x6 adjoint representation of T using formula from class)
+    p_hat = ECE569_VecToso3(p)
+
+    return np.r_[np.c_[R, np.zeros((3, 3))], np.c_[np.dot(p_hat, R), R]] 
 
 def ECE569_MatrixExp6(se3mat):
     """Computes the matrix exponential of an se3 representation of
@@ -300,10 +313,16 @@ def ECE569_MatrixExp6(se3mat):
     omgtheta = ECE569_so3ToVec(se3mat[0: 3, 0: 3])
     if ECE569_NearZero(np.linalg.norm(omgtheta)):
         # TODO: return ...
+        return np.r_[np.c_[np.eye(3), se3mat[0: 3, 3]], [[0, 0, 0, 1]]]
     else:
         theta = ECE569_AxisAng3(omgtheta)[1]
         omgmat = se3mat[0: 3, 0: 3] / theta
         # TODO: return ...
+        R = ECE569_MatrixExp3(se3mat[0: 3, 0: 3])
+
+        G= np.eye(3) * theta + (1 - np.cos(theta)) * omgmat + (theta - np.sin(theta)) * np.dot(omgmat, omgmat)
+        p= np.dot(G, se3mat[0: 3, 3]) / theta
+        return np.r_[np.c_[R, p], [[0, 0, 0, 1]]] 
 
 def ECE569_MatrixLog6(T):
     """Computes the matrix logarithm of a homogeneous transformation matrix
@@ -377,7 +396,8 @@ def ECE569_FKinBody(M, Blist, thetalist):
     T = np.array(M)
     for i in range(len(thetalist)):
         # TODO: T = np.dot(T, ...
-    return T
+        T=np.dot(T, ECE569_MatrixExp6(ECE569_VecTose3(Blist[:, i] * thetalist[i])))
+    return T 
 
 def ECE569_FKinSpace(M, Slist, thetalist):
     """Computes forward kinematics in the space frame for an open chain robot
@@ -410,6 +430,7 @@ def ECE569_FKinSpace(M, Slist, thetalist):
     T = np.array(M)
     for i in range(len(thetalist) - 1, -1, -1):
         # TODO: T = np.dot(..., T)
+        T = np.dot(ECE569_MatrixExp6(ECE569_VecTose3(Slist[:, i] * thetalist[i])), T)
     return T
 
 '''
@@ -445,6 +466,8 @@ def ECE569_JacobianBody(Blist, thetalist):
     for i in range(len(thetalist) - 2, -1, -1):
         # TODO: T = np.dot(T, ...
         # TODO: Jb[:, i] = ...
+        T = np.dot(T, ECE569_MatrixExp6(ECE569_VecTose3(-Blist[:, i + 1] * thetalist[i + 1])))
+        Jb[:, i] = np.dot(ECE569_Adjoint(T), Blist[:, i])
     return Jb
 
 '''
@@ -502,13 +525,20 @@ def ECE569_IKinBody(Blist, M, T, thetalist0, eomg, ev):
     # TODO: calculate Vb
     # Hint: use four of the ECE569 functions from earlier
     # Vb = ...
+    Tsb = ECE569_FKinBody(M, Blist, thetalist)
+    Vb = ECE569_se3ToVec(ECE569_MatrixLog6(np.dot(ECE569_TransInv(Tsb), T)))
+
     err = np.linalg.norm([Vb[0], Vb[1], Vb[2]]) > eomg \
           or np.linalg.norm([Vb[3], Vb[4], Vb[5]]) > ev
     while err and i < maxiterations:
         # TODO: update thetalist
         # Hint: pseudinverse is given by np.linalg.pinv
         # thetalist = thetalist + ...
+        Jb = ECE569_JacobianBody(Blist, thetalist)
+        thetalist = thetalist + np.dot(np.linalg.pinv(Jb), Vb) 
         i += 1
+        Tsb = ECE569_FKinBody(M, Blist, thetalist)
+        Vb = ECE569_se3ToVec(ECE569_MatrixLog6(np.dot(ECE569_TransInv(Tsb), T)))
         # Vb = ...
         err = np.linalg.norm([Vb[0], Vb[1], Vb[2]]) > eomg \
               or np.linalg.norm([Vb[3], Vb[4], Vb[5]]) > ev
@@ -574,14 +604,14 @@ def main():
         alpha[i] = alpha[i-1] + c*g(t[i-1], tfinal, 0.5)*dt/np.sqrt(xdot**2 + ydot**2)
         
     # plot alpha vs t (alpha should go from 0 to 2pi)
-    plt.plot(t, alpha,'b-',label='alpha')
+    """plt.plot(t, alpha,'b-',label='alpha')
     plt.plot(t, np.ones_like(t)*T, 'k--',label='T (period)')
     plt.xlabel('t')
     plt.ylabel('alpha')
     plt.title('alpha vs t')
     plt.legend()
     plt.grid()
-    plt.show()
+    plt.show()"""
         
     # rescale our trajectory with alpha
     x_lissajous = A*np.sin(a*alpha)
@@ -606,7 +636,7 @@ def main():
     v = np.sqrt(xdot**2 + ydot**2)
 
     # plot velocity vs t
-    plt.plot(t[1:], v, 'b-',label='velocity')
+    """plt.plot(t[1:], v, 'b-',label='velocity')
     plt.plot(t[1:], np.ones(len(t[1:]))*c, 'k--',label='average velocity')
     plt.plot(t[1:], np.ones(len(t[1:]))*0.25, 'r--',label='velocity limit')
     plt.xlabel('t')
@@ -614,7 +644,7 @@ def main():
     plt.title('velocity vs t')
     plt.legend()
     plt.grid()
-    plt.show()
+    plt.show()"""
 
     # ==================================== END TRAJECTORY GENERATION ======================================= #
 
@@ -662,11 +692,14 @@ def main():
 
     # calculate Tsd for each time step
     Tsd = np.zeros((4, 4, len(t)))
+    R0, p0 = ECE569_TransToRp(T0)
     for i in range(len(t)):
         # Tsd[:, :, i] = ...
+        pd = p0 + np.array([x[i], y[i], 0])
+        Tsd[:, :, i] = ECE569_RpToTrans(R0, pd)
         
     # plot p(t) vs t in the {s} frame
-    xs = Tsd[0, 3, :]
+    """xs = Tsd[0, 3, :]
     ys = Tsd[1, 3, :]
     zs = Tsd[2, 3, :]
     ax = plt.figure().add_subplot(projection='3d')
@@ -679,7 +712,8 @@ def main():
     ax.set_ylabel('y (m)')
     ax.set_zlabel('z (m)')
     ax.legend()
-    plt.show()
+    plt.show()"""
+
 
     ### Problem 2: Inverse Kinematics
 
@@ -703,13 +737,15 @@ def main():
 
         # TODO: calculate thetaSol for Tsd[:,:,i] with initial guess
         # thetaSol, success = ...
+        initialguess = thetaAll[:, i-1]
+        thetaSol, success = ECE569_IKinBody(B, M, Tsd[:,:,i], initialguess, eomg, ev)
         if not success:
             raise Exception(f'Failed to find a solution at index {i}')
         thetaAll[:, i] = thetaSol
 
     # verify that the joint angles don't change much
     dj = np.diff(thetaAll, axis=1)
-    plt.plot(t[1:], dj[0], 'b-',label='joint 1')
+    """plt.plot(t[1:], dj[0], 'b-',label='joint 1')
     plt.plot(t[1:], dj[1], 'g-',label='joint 2')
     plt.plot(t[1:], dj[2], 'r-',label='joint 3')
     plt.plot(t[1:], dj[3], 'c-',label='joint 4')
@@ -721,13 +757,15 @@ def main():
     plt.legend(bbox_to_anchor=(1.05, 1.0), loc='upper left')
     plt.grid()
     plt.tight_layout()
-    plt.show()
+    plt.show()"""
 
     # verify that the joint angles will trace out our trajectory
     actual_Tsd = np.zeros((4, 4, len(t)))
-    for i in range(len(t)):
+    #for i in range(len(t)):
         # TODO: use forward kinematics to calculate Tsd from our thetaAll
         # actual_Tsd[:,:,i] = ...
+    for i in range(len(t)):
+        actual_Tsd[:,:,i] = ECE569_FKinBody(M, B, thetaAll[:, i])
     
     xs = actual_Tsd[0, 3, :]
     ys = actual_Tsd[1, 3, :]
@@ -736,14 +774,14 @@ def main():
     ax.plot(xs, ys, zs, 'b-',label='p(t)')
     ax.plot(xs[0], ys[0], zs[0], 'go',label='start')
     ax.plot(xs[-1], ys[-1], zs[-1], 'rx',label='end')
-    ax.set_aspect('equal')
+    ax.set_aspect('auto')
     ax.set_xlabel('x (m)')
     ax.set_ylabel('y (m)')
     ax.set_zlabel('z (m)')
     ax.set_title('Verified Trajectory in s frame')
     ax.legend()
     plt.show()
-    
+  
     # Verify the robot does not enter kinematic singularity
     # by plotting the mu3 manipulability measure
     mu3s = np.zeros(len(t))
@@ -752,13 +790,20 @@ def main():
         # Jb = ECE569_JacobianBody(...)          # get the body jacobain for thetaAll[:, i]
         # Jv = ...                               # get the last three rows of Jb
         # mu3s[i] = np.sqrt(np.linalg.det(...))  # compute mu3 = sqrt(det(Jv Jv^T)) using numpy
+
+    for i in range(len(t)):
+        Jb = ECE569_JacobianBody(B, thetaAll[:, i])          # get the body jacobain for thetaAll[:, i]
+        Jv = Jb[3:6, :]                               # get the last three rows of Jb
+        mu3s[i] = np.sqrt(np.linalg.det(np.dot(Jv, Jv.T)))  # compute mu3 = sqrt(det(Jv Jv^T)) using numpy
+
+    """
     plt.plot(t, mu3s, '-')
     plt.xlabel('t (seconds)')
     plt.ylabel(r'$\mu_3 = \sqrt{det(J_v J_v^\top)}$')
     plt.title('Manipulability')
     plt.grid()
     plt.tight_layout()
-    plt.show()
+    plt.show()"""
 
     # save to csv file (you can modify the led column to control the led)
     # led = 1 means the led is on, led = 0 means the led is off
