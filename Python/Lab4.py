@@ -654,6 +654,7 @@ def main():
     ydot = np.diff(y)/dt
     v = np.sqrt(xdot**2 + ydot**2)
 
+
     # ==================================== END TRAJECTORY GENERATION ======================================= #
 
 
@@ -707,6 +708,7 @@ def main():
         Tsd[:, :, i] = T0 @ T_traj
         
     # plot p(t) vs t in the {s} frame
+    #Fig4.3
     """xs = Tsd[0, 3, :]
     ys = Tsd[1, 3, :]
     zs = Tsd[2, 3, :]
@@ -753,6 +755,22 @@ def main():
 
     # verify that the joint angles don't change much
     dj = np.diff(thetaAll, axis=1)
+
+    # Fig 4.4
+    """for k in range(6):
+        plt.plot(t, thetaAll[k], label=f'joint {k+1}')
+    plt.axhline(2*np.pi, color='k', ls='--')
+    plt.axhline(-2*np.pi, color='k', ls='--')
+    plt.xlabel('t (s)')
+    plt.ylabel('joint angles (rad)')
+    plt.title('Joint angles')
+    plt.legend(bbox_to_anchor=(1.05, 1.0), loc='upper left')
+    plt.grid()
+    plt.tight_layout()
+    plt.show()  """
+
+    # Fig 4.5
+
     """plt.plot(t[1:], dj[0], 'b-',label='joint 1')
     plt.plot(t[1:], dj[1], 'g-',label='joint 2')
     plt.plot(t[1:], dj[2], 'r-',label='joint 3')
@@ -778,6 +796,7 @@ def main():
     xs = actual_Tsd[0, 3, :]
     ys = actual_Tsd[1, 3, :]
     zs = actual_Tsd[2, 3, :]
+    #Fig 4.6
     """ax = plt.figure().add_subplot(projection='3d')
     ax.plot(xs, ys, zs, 'b-',label='p(t)')
     ax.plot(xs[0], ys[0], zs[0], 'go',label='start')
@@ -804,14 +823,14 @@ def main():
         Jv = Jb[3:6, :]                               # get the last three rows of Jb
         mu3s[i] = np.sqrt(max(0.0, np.linalg.det(np.dot(Jv, Jv.T))))  # compute mu3 = sqrt(det(Jv Jv^T)) using numpy
 
-    
-    """plt.plot(t, mu3s, '-')
+    #Fig 4.7
+    plt.plot(t, mu3s, '-')
     plt.xlabel('t (seconds)')
     plt.ylabel(r'$\mu_3 = \sqrt{det(J_v J_v^\top)}$')
     plt.title('Manipulability')
     plt.grid()
     plt.tight_layout()
-    plt.show()"""
+    plt.show()
 
     # save to csv file (you can modify the led column to control the led)
     # led = 1 means the led is on, led = 0 means the led is off
@@ -820,7 +839,32 @@ def main():
     # TODO: replace the csv filename with your own
     #np.savetxt('krish463.csv', data, delimiter=',')
     np.savetxt('krish463_bonus.csv', data, delimiter=',') # only need to submit the bonus trajectory to Brightspace
-    
+
+    # Fig 4.1
+    """plt.figure()
+    plt.plot(x[led == 1], y[led == 1], 'b.', ms =1, label='LED on')
+    plt.plot(x[led == 0], y[led == 0], 'r.', ms =1, label='LED off')
+    plt.plot([-0.16, 0.16, 0.16, -0.16, -0.16], [-0.16, -0.16, 0.16, 0.16, -0.16], 'k--', label='workspace limit')
+    plt.axis('equal')
+    plt.grid
+    plt.legend()
+    plt.xlabel('x (m)')
+    plt.ylabel('y (m)')
+    plt.title('Desired Bonus Trajectory')
+    plt.show()"""
+
+    #Fig 4.2 
+    """plt.figure()
+    plt.plot(t[1:], v, 'b-',label='velocity')
+    plt.plot(t[1:], np.full(len(t)-1, c), 'k--',label='average velocity')
+    plt.plot(t[1:], np.full(len(t)-1, 0.25), 'r--',label='velocity limit')
+    plt.xlabel('t (s)')
+    plt.ylabel('velocity (m/s)')
+    plt.title('Velocity vs Time')
+    plt.legend()
+    plt.grid()
+    plt.show()"""
+
 
 
 if __name__ == "__main__":

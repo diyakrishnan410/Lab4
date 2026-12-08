@@ -12,4 +12,5 @@ py_joint_pub.egg-info/top_level.txt
 py_joint_pub.egg-info/zip-safe
 resource/example_lissajous.csv
 resource/krish463.csv
+resource/krish463_bonus.csv
 resource/py_joint_pub
