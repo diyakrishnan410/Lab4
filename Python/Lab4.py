@@ -576,7 +576,7 @@ def main():
     # generating a trajectory. If you do the bonus,
     # you will need to modify this section of the code.
     # For now, skip to Problem 1.
-    T = 2*np.pi
+    """T = 2*np.pi
     t_0_2pi = np.linspace(0, T, 1000)
     A = 0.16 
     B = 0.08
@@ -604,14 +604,14 @@ def main():
         alpha[i] = alpha[i-1] + c*g(t[i-1], tfinal, 0.5)*dt/np.sqrt(xdot**2 + ydot**2)
         
     # plot alpha vs t (alpha should go from 0 to 2pi)
-    """plt.plot(t, alpha,'b-',label='alpha')
+    plt.plot(t, alpha,'b-',label='alpha')
     plt.plot(t, np.ones_like(t)*T, 'k--',label='T (period)')
     plt.xlabel('t')
     plt.ylabel('alpha')
     plt.title('alpha vs t')
     plt.legend()
     plt.grid()
-    plt.show()"""
+    plt.show()
         
     # rescale our trajectory with alpha
     x_lissajous = A*np.sin(a*alpha)
@@ -636,7 +636,7 @@ def main():
     v = np.sqrt(xdot**2 + ydot**2)
 
     # plot velocity vs t
-    """plt.plot(t[1:], v, 'b-',label='velocity')
+    plt.plot(t[1:], v, 'b-',label='velocity')
     plt.plot(t[1:], np.ones(len(t[1:]))*c, 'k--',label='average velocity')
     plt.plot(t[1:], np.ones(len(t[1:]))*0.25, 'r--',label='velocity limit')
     plt.xlabel('t')
@@ -645,6 +645,14 @@ def main():
     plt.legend()
     plt.grid()
     plt.show()"""
+
+    from bat_trajectory import make_bat_trajectory
+    t, x, y, led = make_bat_trajectory()
+    dt = 0.002
+    c = np.sum(np.hypot(np.diff(x), np.diff(y))) / (t[-1])
+    xdot = np.diff(x)/dt
+    ydot = np.diff(y)/dt
+    v = np.sqrt(xdot**2 + ydot**2)
 
     # ==================================== END TRAJECTORY GENERATION ======================================= #
 
@@ -797,21 +805,21 @@ def main():
         mu3s[i] = np.sqrt(max(0.0, np.linalg.det(np.dot(Jv, Jv.T))))  # compute mu3 = sqrt(det(Jv Jv^T)) using numpy
 
     
-    plt.plot(t, mu3s, '-')
+    """plt.plot(t, mu3s, '-')
     plt.xlabel('t (seconds)')
     plt.ylabel(r'$\mu_3 = \sqrt{det(J_v J_v^\top)}$')
     plt.title('Manipulability')
     plt.grid()
     plt.tight_layout()
-    plt.show()
+    plt.show()"""
 
     # save to csv file (you can modify the led column to control the led)
     # led = 1 means the led is on, led = 0 means the led is off
-    led = np.ones_like(t)
+    #led = np.ones_like(t)
     data = np.column_stack((t, thetaAll.T, led))
     # TODO: replace the csv filename with your own
-    np.savetxt('krish463.csv', data, delimiter=',')
-    # np.savetxt('my_purdue_id_bonus.csv', data, delimiter=',') # only need to submit the bonus trajectory to Brightspace
+    #np.savetxt('krish463.csv', data, delimiter=',')
+    np.savetxt('krish463_bonus.csv', data, delimiter=',') # only need to submit the bonus trajectory to Brightspace
     
 
 
